@@ -1,0 +1,48 @@
+2026-04-26T15:30:44.139159452Z Starting ForgeaBot runtime for bot: 0de82076-93e1-45e4-b3d8-8c2d7a61c965
+2026-04-26T15:30:44.140361211Z Loading configuration from API...
+2026-04-26T15:30:44.742362421Z Configuration loaded. Bot type: nocode, Runtime: nodejs
+2026-04-26T15:30:44.742405242Z Running in NO-CODE mode with 0 modules
+2026-04-26T15:30:44.838407874Z Local database initialized
+2026-04-26T15:30:45.334317233Z [ModuleLoader] Registered 6 available modules
+2026-04-26T15:30:45.337022468Z Health server listening on port 8080
+2026-04-26T15:30:45.337767463Z Connecting to Discord...
+2026-04-26T15:30:49.037257603Z Bot logged in as BOTNIGHT#8816
+2026-04-26T15:30:49.037416215Z [EventRouter] Registering 5 event types...
+2026-04-26T15:30:49.037851835Z [EventRouter] Registered: GuildMemberAdd
+2026-04-26T15:30:49.037858799Z [EventRouter] Registered: GuildMemberRemove
+2026-04-26T15:30:49.037899893Z [EventRouter] Registered: MessageReactionAdd
+2026-04-26T15:30:49.037903714Z [EventRouter] Registered: MessageReactionRemove
+2026-04-26T15:30:49.037906003Z [EventRouter] Registered: MessageCreate
+2026-04-26T15:30:49.037908604Z Events registered
+2026-04-26T15:30:49.038073169Z [ModuleLoader] Loading 0 enabled modules...
+2026-04-26T15:30:49.038077677Z [ModuleLoader] Successfully loaded 0 modules
+2026-04-26T15:30:49.038114945Z Modules loaded
+2026-04-26T15:30:49.038269010Z [CommandRegistry] Total module commands collected: 0
+2026-04-26T15:30:49.038405572Z [CommandRegistry] Loaded custom command: /!تنشيط (slash)
+2026-04-26T15:30:49.038423175Z [CommandRegistry] Total custom commands loaded: 1
+2026-04-26T15:30:49.038597791Z [CommandRegistry] Interaction handler registered
+2026-04-26T15:30:49.038762227Z [CommandRegistry] Prefix command handler registered
+2026-04-26T15:30:49.133273570Z (node:1) DeprecationWarning: The ready event has been renamed to clientReady to distinguish it from the gateway READY event and will only emit under that name in v15. Please use clientReady instead.
+2026-04-26T15:30:49.133314557Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-04-26T15:30:49.135922430Z Discord client error: ExpectedConstraintError > s.string().regex()
+2026-04-26T15:30:49.135948295Z   Invalid string format
+2026-04-26T15:30:49.135951322Z 
+2026-04-26T15:30:49.135954262Z   Expected: expected /^[\p{Ll}\p{Lm}\p{Lo}\p{N}\p{sc=Devanagari}\p{sc=Thai}_-]+$/u.test(expected) to be true
+2026-04-26T15:30:49.135956477Z 
+2026-04-26T15:30:49.135959201Z   Received:
+2026-04-26T15:30:49.135961331Z   | '!تنشيط'
+2026-04-26T15:30:49.135963133Z 
+2026-04-26T15:30:49.135974152Z     at Object.run (/app/node_modules/@sapphire/shapeshift/dist/cjs/index.cjs:2475:64)
+2026-04-26T15:30:49.135977097Z     at /app/node_modules/@sapphire/shapeshift/dist/cjs/index.cjs:972:67
+2026-04-26T15:30:49.135979993Z     at Array.reduce (<anonymous>)
+2026-04-26T15:30:49.135982206Z     at _StringValidator.parse (/app/node_modules/@sapphire/shapeshift/dist/cjs/index.cjs:972:29)
+2026-04-26T15:30:49.135984351Z     at validateName (/app/node_modules/@discordjs/builders/dist/index.js:3496:17)
+2026-04-26T15:30:49.135986223Z     at MixedClass.setName (/app/node_modules/@discordjs/builders/dist/index.js:3598:5)
+2026-04-26T15:30:49.135988454Z     at CommandRegistry.registerWithDiscord (file:///app/dist/core/command-registry.js:60:22)
+2026-04-26T15:30:49.135990851Z     at Client.<anonymous> (file:///app/dist/index.js:123:31)
+2026-04-26T15:30:49.135992719Z     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-04-26T15:35:15.380733113Z [ConfigLoader] Config change detected during polling
+2026-04-26T15:35:15.381012191Z Configuration updated, reloading modules...
+2026-04-26T15:35:15.381077591Z [CommandRegistry] No custom commands to load
+2026-04-26T15:35:15.381099736Z [CommandRegistry] No commands to register
+2026-04-26T15:35:15.381345697Z [FlowEngine] Updated: 0 flows
